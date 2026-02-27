@@ -91,4 +91,29 @@
 90: When attacking monsters, value% chance to cast Dragon’s Rage
 91: When attacking monsters, value% chance to cast Frozen Soul
 92: When attacking monsters, value% chance to cast Primordial Power
-93–124: Unknown
+93: When attacked, Enchanced Frost Wave is cast at a %value chance
+94: Enhanced Bloody Berserk lv.value activate at all times
+95: Amplify ATK by value% of movement speed increase (ATK increase limited to 40%)
+96: Take value% less damage for 6 sec if damage-absorbing shield is activated
+97: Hunter's Gold gain increase by value%
+98: Blood Explosion lv.value can be activated
+99: Decrease value% damage taken grom hunter
+100: Increase value% damage dealt to hunter
+101: Berseker;s Wrath lv. value activates at all times
+102: Sun's aura is cast at a value% chance
+103: value% chance to cast Replication when a ranger casts an attacking skill
+104: Ruler of the Sky lv. valule activates at all times
+105: Enhanced king of the underworld lv. value activates at all times
+106: Dragon's blessing lv. value activates at all times
+107: Aura of Sacrifice lv.value can be activated
+108: Increase duration time of concentrate value sec
+109: When attacking, strike of destruction is cast at a value% chance
+110: Ignore value% of the enemy's evasion to deal damage
+111: When attacking monsters, Poison Fang is cast at a value% chance
+112: When attacking monsters, Curse Aura is cast at value% chance
+113: When attacking monsters, value% chance to cast Frozen Heart
+114: When attacking, Hydro Pillar is cast at a value% chance
+115: Ancient Breath lv.value activates at all times
+116: Enhanced thunder dragon's rage lv.value activates at all times
+117: When attacked, Light Explosion is cast at a value% chance
+118-124: Unknown
